@@ -1,0 +1,431 @@
+{
+  "engine": "SQLite 3.51.2",
+  "table_counts": {
+    "dim_date": 30,
+    "dim_product": 10,
+    "dim_store": 3,
+    "dim_supplier": 5,
+    "fact_inventory": 811
+  },
+  "custom_index_count": 13,
+  "custom_indexes": [
+    "idx_date_date",
+    "idx_date_year_month",
+    "idx_fact_date_key",
+    "idx_fact_date_product",
+    "idx_fact_product_key",
+    "idx_fact_product_store",
+    "idx_fact_stock_status",
+    "idx_fact_store_key",
+    "idx_fact_supplier_key",
+    "idx_fact_transaction_date",
+    "idx_product_category",
+    "idx_store_location",
+    "idx_store_type"
+  ],
+  "foreign_key_violations": 0,
+  "full_star_join_row_count": 811,
+  "analytical_queries": [
+    {
+      "query_number": 1,
+      "row_count": 6,
+      "columns": [
+        "store_name",
+        "year",
+        "month",
+        "month_name",
+        "total_revenue",
+        "total_quantity_sold",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "store_name": "Downtown Branch",
+          "year": 2025,
+          "month": 11,
+          "month_name": "November",
+          "total_revenue": 451778.46,
+          "total_quantity_sold": 2354,
+          "transaction_count": 238
+        },
+        {
+          "store_name": "Suburban Mall",
+          "year": 2025,
+          "month": 11,
+          "month_name": "November",
+          "total_revenue": 428044.41,
+          "total_quantity_sold": 2159,
+          "transaction_count": 239
+        },
+        {
+          "store_name": "Airport Store",
+          "year": 2025,
+          "month": 11,
+          "month_name": "November",
+          "total_revenue": 410224.11,
+          "total_quantity_sold": 2189,
+          "transaction_count": 251
+        },
+        {
+          "store_name": "Downtown Branch",
+          "year": 2025,
+          "month": 12,
+          "month_name": "December",
+          "total_revenue": 57371.33,
+          "total_quantity_sold": 267,
+          "transaction_count": 30
+        },
+        {
+          "store_name": "Airport Store",
+          "year": 2025,
+          "month": 12,
+          "month_name": "December",
+          "total_revenue": 54786.53,
+          "total_quantity_sold": 247,
+          "transaction_count": 29
+        },
+        {
+          "store_name": "Suburban Mall",
+          "year": 2025,
+          "month": 12,
+          "month_name": "December",
+          "total_revenue": 35354.56,
+          "total_quantity_sold": 244,
+          "transaction_count": 24
+        }
+      ]
+    },
+    {
+      "query_number": 2,
+      "row_count": 15,
+      "columns": [
+        "category",
+        "product_name",
+        "store_name",
+        "quantity_on_hand",
+        "reorder_level",
+        "units_short",
+        "stock_status"
+      ],
+      "rows": [
+        {
+          "category": "Accessories",
+          "product_name": "Keyboard",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 0,
+          "reorder_level": 28,
+          "units_short": 28,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "Monitor",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 1,
+          "reorder_level": 29,
+          "units_short": 28,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "External SSD",
+          "store_name": "Airport Store",
+          "quantity_on_hand": 1,
+          "reorder_level": 29,
+          "units_short": 28,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "Keyboard",
+          "store_name": "Downtown Branch",
+          "quantity_on_hand": 2,
+          "reorder_level": 29,
+          "units_short": 27,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "Laptop",
+          "store_name": "Airport Store",
+          "quantity_on_hand": 3,
+          "reorder_level": 29,
+          "units_short": 26,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "Keyboard",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 4,
+          "reorder_level": 29,
+          "units_short": 25,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Furniture",
+          "product_name": "Desk Lamp",
+          "store_name": "Airport Store",
+          "quantity_on_hand": 2,
+          "reorder_level": 27,
+          "units_short": 25,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "Phone Charger",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 4,
+          "reorder_level": 28,
+          "units_short": 24,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "Headphones",
+          "store_name": "Downtown Branch",
+          "quantity_on_hand": 5,
+          "reorder_level": 29,
+          "units_short": 24,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "Mouse",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 5,
+          "reorder_level": 28,
+          "units_short": 23,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "External SSD",
+          "store_name": "Airport Store",
+          "quantity_on_hand": 1,
+          "reorder_level": 24,
+          "units_short": 23,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "Monitor",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 2,
+          "reorder_level": 25,
+          "units_short": 23,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "External SSD",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 6,
+          "reorder_level": 29,
+          "units_short": 23,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Electronics",
+          "product_name": "External SSD",
+          "store_name": "Suburban Mall",
+          "quantity_on_hand": 6,
+          "reorder_level": 29,
+          "units_short": 23,
+          "stock_status": "Low Stock"
+        },
+        {
+          "category": "Accessories",
+          "product_name": "USB Cable",
+          "store_name": "Downtown Branch",
+          "quantity_on_hand": 2,
+          "reorder_level": 24,
+          "units_short": 22,
+          "stock_status": "Low Stock"
+        }
+      ]
+    },
+    {
+      "query_number": 3,
+      "row_count": 10,
+      "columns": [
+        "product_name",
+        "category",
+        "total_units_sold",
+        "total_revenue",
+        "avg_revenue_per_transaction",
+        "transaction_count"
+      ],
+      "rows": [
+        {
+          "product_name": "Laptop",
+          "category": "Electronics",
+          "total_units_sold": 732,
+          "total_revenue": 658792.68,
+          "avg_revenue_per_transaction": 7660.38,
+          "transaction_count": 86
+        },
+        {
+          "product_name": "Monitor",
+          "category": "Electronics",
+          "total_units_sold": 772,
+          "total_revenue": 308792.28,
+          "avg_revenue_per_transaction": 3590.61,
+          "transaction_count": 86
+        },
+        {
+          "product_name": "External SSD",
+          "category": "Electronics",
+          "total_units_sold": 745,
+          "total_revenue": 134092.55,
+          "avg_revenue_per_transaction": 1697.37,
+          "transaction_count": 79
+        },
+        {
+          "product_name": "Headphones",
+          "category": "Accessories",
+          "total_units_sold": 831,
+          "total_revenue": 124641.69,
+          "avg_revenue_per_transaction": 1501.71,
+          "transaction_count": 83
+        },
+        {
+          "product_name": "Webcam",
+          "category": "Electronics",
+          "total_units_sold": 802,
+          "total_revenue": 72171.98,
+          "avg_revenue_per_transaction": 913.57,
+          "transaction_count": 79
+        },
+        {
+          "product_name": "Keyboard",
+          "category": "Accessories",
+          "total_units_sold": 751,
+          "total_revenue": 60072.49,
+          "avg_revenue_per_transaction": 741.64,
+          "transaction_count": 81
+        },
+        {
+          "product_name": "Desk Lamp",
+          "category": "Furniture",
+          "total_units_sold": 681,
+          "total_revenue": 31319.19,
+          "avg_revenue_per_transaction": 396.45,
+          "transaction_count": 79
+        },
+        {
+          "product_name": "Mouse",
+          "category": "Accessories",
+          "total_units_sold": 744,
+          "total_revenue": 22312.56,
+          "avg_revenue_per_transaction": 278.91,
+          "transaction_count": 80
+        },
+        {
+          "product_name": "Phone Charger",
+          "category": "Accessories",
+          "total_units_sold": 596,
+          "total_revenue": 14894.04,
+          "avg_revenue_per_transaction": 190.95,
+          "transaction_count": 78
+        },
+        {
+          "product_name": "USB Cable",
+          "category": "Accessories",
+          "total_units_sold": 806,
+          "total_revenue": 10469.94,
+          "avg_revenue_per_transaction": 130.87,
+          "transaction_count": 80
+        }
+      ]
+    },
+    {
+      "query_number": 4,
+      "row_count": 3,
+      "columns": [
+        "category",
+        "total_transactions",
+        "low_stock_events",
+        "low_stock_pct",
+        "category_revenue"
+      ],
+      "rows": [
+        {
+          "category": "Electronics",
+          "total_transactions": 330,
+          "low_stock_events": 70,
+          "low_stock_pct": 21.21,
+          "category_revenue": 1173849.49
+        },
+        {
+          "category": "Accessories",
+          "total_transactions": 402,
+          "low_stock_events": 74,
+          "low_stock_pct": 18.41,
+          "category_revenue": 232390.72
+        },
+        {
+          "category": "Furniture",
+          "total_transactions": 79,
+          "low_stock_events": 12,
+          "low_stock_pct": 15.19,
+          "category_revenue": 31319.19
+        }
+      ]
+    },
+    {
+      "query_number": 5,
+      "row_count": 5,
+      "columns": [
+        "supplier_id",
+        "supplier_name",
+        "total_shipments",
+        "total_units_on_hand",
+        "total_units_sold",
+        "total_revenue"
+      ],
+      "rows": [
+        {
+          "supplier_id": "SUP03",
+          "supplier_name": "Supplier SUP03",
+          "total_shipments": 171,
+          "total_units_on_hand": 8499,
+          "total_units_sold": 1688,
+          "total_revenue": 328987.12
+        },
+        {
+          "supplier_id": "SUP01",
+          "supplier_name": "Supplier SUP01",
+          "total_shipments": 169,
+          "total_units_on_hand": 7700,
+          "total_units_sold": 1481,
+          "total_revenue": 320232.19
+        },
+        {
+          "supplier_id": "SUP04",
+          "supplier_name": "Supplier SUP04",
+          "total_shipments": 162,
+          "total_units_on_hand": 8316,
+          "total_units_sold": 1342,
+          "total_revenue": 293811.58
+        },
+        {
+          "supplier_id": "SUP05",
+          "supplier_name": "Supplier SUP05",
+          "total_shipments": 157,
+          "total_units_on_hand": 8288,
+          "total_units_sold": 1503,
+          "total_revenue": 258543.97
+        },
+        {
+          "supplier_id": "SUP02",
+          "supplier_name": "Supplier SUP02",
+          "total_shipments": 152,
+          "total_units_on_hand": 7372,
+          "total_units_sold": 1446,
+          "total_revenue": 235984.54
+        }
+      ]
+    }
+  ]
+}

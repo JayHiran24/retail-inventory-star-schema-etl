@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price
+P001,Laptop,Electronics,899.99
+P002,Mouse,Accessories,29.99
+P003,Keyboard,Accessories,79.99
+P004,Monitor,Electronics,399.99
+P005,Headphones,Accessories,149.99
+P006,USB Cable,Accessories,12.99
+P007,Webcam,Electronics,89.99
+P008,Desk Lamp,Furniture,45.99
+P009,Phone Charger,Accessories,24.99
+P010,External SSD,Electronics,179.99

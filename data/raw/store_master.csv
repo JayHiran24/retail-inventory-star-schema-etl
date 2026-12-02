@@ -1,0 +1,4 @@
+store_id,store_name,location,store_type
+S001,Downtown Branch,"New York, NY",Flagship
+S002,Suburban Mall,"Los Angeles, CA",Standard
+S003,Airport Store,"Chicago, IL",Express
